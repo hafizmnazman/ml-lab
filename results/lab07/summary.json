@@ -1,0 +1,120 @@
+{
+  "environment": {
+    "python": "3.12.10",
+    "torch": "2.15.0+cpu",
+    "device": "cpu"
+  },
+  "split": {
+    "fit": 2868,
+    "validation": 955,
+    "test": 1797
+  },
+  "mlp": {
+    "final_epoch": 20,
+    "final_validation": 0.9759,
+    "final_train": 0.9965,
+    "best_epoch": 16,
+    "best_validation": 0.9801,
+    "largest_epoch_swing": 0.0073,
+    "weights": 9610
+  },
+  "cnn": {
+    "final_epoch": 20,
+    "final_validation": 0.9812,
+    "final_train": 0.9986,
+    "best_epoch": 17,
+    "best_validation": 0.9822,
+    "largest_epoch_swing": 0.0136,
+    "weights": 13706
+  },
+  "test_accuracy": {
+    "logistic on PCA (Lab 4)": 0.9477,
+    "dense network": 0.9583,
+    "CNN": 0.9688
+  },
+  "test_errors": {
+    "logistic on PCA (Lab 4)": 94,
+    "dense network": 75,
+    "CNN": 56
+  },
+  "one_nearest_neighbour": {
+    "2868_rows": 0.9772,
+    "3823_rows": 0.98
+  },
+  "cnn_top_confusions": [
+    {
+      "true": 7,
+      "predicted": 9,
+      "count": 11
+    },
+    {
+      "true": 8,
+      "predicted": 9,
+      "count": 6
+    },
+    {
+      "true": 2,
+      "predicted": 8,
+      "count": 5
+    },
+    {
+      "true": 3,
+      "predicted": 8,
+      "count": 5
+    },
+    {
+      "true": 9,
+      "predicted": 4,
+      "count": 4
+    }
+  ],
+  "saved_model": {
+    "path": "models/digits_cnn.pt",
+    "size_kb": 57.1,
+    "reload_reproduces_predictions": true
+  },
+  "try_epochs": {
+    "5_epochs": {
+      "final_epoch": 5,
+      "final_validation": 0.9644,
+      "final_train": 0.9801,
+      "best_epoch": 5,
+      "best_validation": 0.9644,
+      "largest_epoch_swing": 0.0
+    },
+    "40_epochs": {
+      "final_epoch": 40,
+      "final_validation": 0.9822,
+      "final_train": 0.9986,
+      "best_epoch": 31,
+      "best_validation": 0.9853,
+      "largest_epoch_swing": 0.0178
+    }
+  },
+  "try_ablation": {
+    "dense network (no convolution)": {
+      "weights": 9610,
+      "validation_mean": 0.9749,
+      "validation_min": 0.9717,
+      "validation_max": 0.977,
+      "training_mean": 0.9982,
+      "validation_errors_mean": 24.0
+    },
+    "CNN, one block": {
+      "weights": 17258,
+      "validation_mean": 0.9797,
+      "validation_min": 0.9759,
+      "validation_max": 0.9822,
+      "training_mean": 0.9962,
+      "validation_errors_mean": 19.4
+    },
+    "CNN, two blocks (Part C)": {
+      "weights": 13706,
+      "validation_mean": 0.9824,
+      "validation_min": 0.978,
+      "validation_max": 0.9853,
+      "training_mean": 0.9987,
+      "validation_errors_mean": 16.8
+    }
+  }
+}

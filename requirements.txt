@@ -7,4 +7,4 @@ scipy==1.18.0    # comes with scikit-learn; pinned so a fresh install reproduces
 joblib==1.5.3
 jupyterlab==4.6.4
 ipykernel==7.3.0
-# torch    # labs 7 and 8 (CNN, LSTM): uncomment when we get there, the CPU build is enough
+torch==2.15.0    # lab 7 (dense network and CNN); the CPU build is enough, see the README

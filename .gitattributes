@@ -12,3 +12,5 @@ all_datasets/*.csv -text
 *.jpeg binary
 *.zip binary
 *.joblib binary
+*.pt binary
+*.npy binary
