@@ -1,0 +1,233 @@
+{
+  "isolation_forest": {
+    "test_rows": 3000,
+    "test_frauds": 45,
+    "prevalence": 0.015,
+    "roc_auc": 0.9518,
+    "average_precision": 0.2249,
+    "ap_over_prevalence": 15.0,
+    "precision_top_100": 0.2,
+    "frauds_in_top_100": 20
+  },
+  "self_training": {
+    "pool": 319,
+    "validation": 107,
+    "test": 143,
+    "labels_kept": 89,
+    "validation_accuracy": 0.9626,
+    "labelled_only_validation_accuracy": 0.972,
+    "pseudo_labels_added": 201,
+    "pseudo_labels_correct": 200,
+    "rounds": 4
+  },
+  "active_learning_curve": {
+    "labels": [
+      40,
+      55,
+      70,
+      85,
+      100,
+      115,
+      130,
+      145
+    ],
+    "uncertainty": [
+      0.9439,
+      0.9252,
+      0.9813,
+      0.9533,
+      0.9533,
+      0.9533,
+      0.9533,
+      0.9533
+    ],
+    "random": [
+      0.9439,
+      0.9533,
+      0.9626,
+      0.9626,
+      0.9533,
+      0.9533,
+      0.9626,
+      0.9626
+    ]
+  },
+  "final_test": {
+    "uncertainty_sampling": 0.972,
+    "random_querying": 0.972,
+    "self_training": 0.958,
+    "labelled_only_baseline": 0.965,
+    "labels": {
+      "uncertainty_sampling": 145,
+      "random_querying": 145,
+      "self_training": 89,
+      "labelled_only_baseline": 89
+    }
+  },
+  "review_budgets": {
+    "50": {
+      "frauds_found": 14,
+      "false_alarms": 36,
+      "precision": 0.28,
+      "recall": 0.3111
+    },
+    "100": {
+      "frauds_found": 20,
+      "false_alarms": 80,
+      "precision": 0.2,
+      "recall": 0.4444
+    },
+    "300": {
+      "frauds_found": 37,
+      "false_alarms": 263,
+      "precision": 0.1233,
+      "recall": 0.8222
+    }
+  },
+  "active_learning_repeats": {
+    "20_per_class": {
+      "labels": [
+        40,
+        55,
+        70,
+        85,
+        100,
+        115,
+        130,
+        145
+      ],
+      "uncertainty": [
+        0.9467,
+        0.9545,
+        0.9601,
+        0.9573,
+        0.9573,
+        0.9555,
+        0.9551,
+        0.9555
+      ],
+      "random": [
+        0.9467,
+        0.9492,
+        0.9505,
+        0.952,
+        0.9508,
+        0.9505,
+        0.9517,
+        0.9517
+      ],
+      "mean_gain": [
+        0.0,
+        0.0053,
+        0.0097,
+        0.0053,
+        0.0065,
+        0.005,
+        0.0034,
+        0.0037
+      ],
+      "uncertainty_ahead": [
+        0,
+        12,
+        18,
+        17,
+        14,
+        16,
+        11,
+        11
+      ],
+      "tied": [
+        30,
+        10,
+        7,
+        9,
+        14,
+        8,
+        15,
+        12
+      ],
+      "random_ahead": [
+        0,
+        8,
+        5,
+        4,
+        2,
+        6,
+        4,
+        7
+      ]
+    },
+    "10_per_class": {
+      "labels": [
+        20,
+        35,
+        50,
+        65,
+        80,
+        95,
+        110,
+        125
+      ],
+      "uncertainty": [
+        0.9215,
+        0.9442,
+        0.9595,
+        0.9583,
+        0.9539,
+        0.9539,
+        0.9536,
+        0.9536
+      ],
+      "random": [
+        0.9215,
+        0.9389,
+        0.9436,
+        0.9439,
+        0.9442,
+        0.9495,
+        0.9505,
+        0.9551
+      ],
+      "mean_gain": [
+        0.0,
+        0.0053,
+        0.0159,
+        0.0143,
+        0.0097,
+        0.0044,
+        0.0031,
+        -0.0016
+      ],
+      "uncertainty_ahead": [
+        0,
+        19,
+        21,
+        21,
+        14,
+        14,
+        12,
+        9
+      ],
+      "tied": [
+        30,
+        1,
+        6,
+        6,
+        14,
+        10,
+        12,
+        10
+      ],
+      "random_ahead": [
+        0,
+        10,
+        3,
+        3,
+        2,
+        6,
+        6,
+        11
+      ]
+    }
+  }
+}

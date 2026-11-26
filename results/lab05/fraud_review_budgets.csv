@@ -1,0 +1,4 @@
+review_budget,frauds_found,false_alarms,precision,recall
+50,14,36,0.28,0.3111
+100,20,80,0.2,0.4444
+300,37,263,0.1233,0.8222
